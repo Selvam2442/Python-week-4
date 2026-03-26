@@ -51,10 +51,11 @@ The project helps in identifying patterns, trends, and insights from student dat
 ## 🖼️ Sample Visualizations
 
 ### 📊 Average Marks by Department
-![Average Marks](https://via.placeholder.com/800x400.png?text=Average+Marks+Chart)
+<img width="1002" height="755" alt="image" src="https://github.com/user-attachments/assets/9a0e9ec3-689f-4046-bf35-07e309713138" />
+
 
 ### 📉 Grade Distribution
-![Grade Distribution](https://via.placeholder.com/800x400.png?text=Grade+Distribution)
+<img width="718" height="748" alt="image" src="https://github.com/user-attachments/assets/2c7f3c31-e91a-4188-a871-bc16a5fafd92" />
 
 ---
 
